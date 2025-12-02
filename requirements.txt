@@ -1,0 +1,9 @@
+# Contenido inicial de requirements.txt:
+# fastapi
+# uvicorn
+# pydantic
+# python-dotenv
+fastapi
+uvicorn
+pydantic
+pydantic-settings
